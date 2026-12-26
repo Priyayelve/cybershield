@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: cybershield
+    runtime: docker
+    plan: free
+    autoDeployTrigger: "off"
+    healthCheckPath: /health
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true

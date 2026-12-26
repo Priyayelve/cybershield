@@ -1,0 +1,13 @@
+*
+!package*.json
+!index.html
+!tsconfig.json
+!vite.config.js
+!src/
+!src/**
+!requirements.txt
+!app.py
+!simulation.py
+!samples/
+!samples/agent.conf
+!samples/policy.conf
